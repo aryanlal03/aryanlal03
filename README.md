@@ -51,7 +51,7 @@ Key features include:
 - Firestore-backed user profiles and matches
 - Contact-based friend invitations
 
-[View the repository](https://github.com/aryanlal03/fight-club-android)
+[View the repository](https://github.com/aryanlal03/fight-club-android) (Publication in progress)
 
 ---
 
