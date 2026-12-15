@@ -24,9 +24,15 @@ Worked within the Android development team, developing reusable components, impl
 - **Data Science and ML:** Pandas, NumPy, scikit-learn, Matplotlib, Seaborn
 - **Software Development:** Git, Firebase, Jetpack Compose, object-oriented programming and testing
 
-## Other Projects
+## Previous Projects
 
-- [Fight Club](https://github.com/aryanlal03/fight-club-android) — A combat sports matchmaking application developed using Kotlin, Jetpack Compose and Firebase.
+### [Loughborough Traffic Simulation](https://github.com/aryanlal03/loughborough-traffic-simulation)
+
+My final year dissertation undertaken at Loughborough University in 2025, investigating whether historical traffic data, machine learning and statistical modelling could be used to create a realistic traffic simulation of Loughborough.
+
+The project involved data preprocessing, Gradient Boosting Regression, spatial autoregressive modelling, geographical data processing and microscopic traffic simulation using Eclipse SUMO.
+
+The repository includes my original implementation, experimental results and retrospective observations regarding the limitations of my methodology.
 
 ## Career Interests
 
