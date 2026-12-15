@@ -1,75 +1,37 @@
-# Hi, I'm Aryan 👋
+# Hi, I'm Aryan
 
-I'm a Computer Science and Mathematics graduate with commercial software
-engineering experience from a year-long placement at Dyson. I primarily
-work with Kotlin, Java and Python, with interests spanning Android
-development, software engineering and applied machine learning.
+I'm a Computer Science and Mathematics graduate from Loughborough University with previous commercial software engineering experience at Dyson.
 
-## Experience
-
-### Software Engineer Intern — Dyson
-
-During my placement at Dyson, I worked within the Android application
-team using Kotlin and Jetpack Compose.
-
-My work included:
-
-- Developing reusable Jetpack Compose UI components for other product teams
-- Collaborating with engineers and designers to define component requirements
-- Testing components used within the MyDyson Android application
-- Creating custom lint rules to improve code quality and consistency
-- Developing a Kotlin-based application for managing shared Android test devices
-- Presenting completed work during Agile sprint demonstrations
-
-## Technical Skills
-
-**Languages:** Kotlin, Java, Python
-
-**Android:** Jetpack Compose, ViewModel, Navigation Compose, DataStore,
-Firebase Authentication, Cloud Firestore, Firebase Storage
-
-**Python and data:** Pandas, NumPy, scikit-learn, Matplotlib, time-series
-forecasting, data preprocessing and model evaluation
-
-**Engineering:** Git, object-oriented programming, testing, Agile development,
-requirements gathering and technical presentations
-
-## Featured Projects
-
-### 🥊 Fighter Matching Android Application
-
-A fun little Android matchmaking application for combat-sports users, built with
-Kotlin, Jetpack Compose and Firebase.
-
-Key features include:
-
-- Firebase authentication and multi-stage profile onboarding
-- Profile-image uploads using Firebase Storage
-- Swipe-based discovery with animated cards
-- Mutual-like detection and match creation
-- Persistent one-step swipe rewind using Jetpack DataStore
-- Firestore-backed user profiles and matches
-- Contact-based friend invitations
-
-[View the repository](https://github.com/aryanlal03/fight-club-android) (Publication in progress)
-
----
+My current interests lie in machine learning, artificial intelligence and data science, particularly in understanding the mathematics behind machine learning algorithms and their application to real-world problems.
 
 ## Currently Working On
 
-- Improving the architecture, testing and documentation of Fighter Match
+### [Mission Control](https://github.com/aryanlal03/mission-control)
 
-## Roles I'm Interested In
+An independent machine learning project investigating exoplanet classification using observational data from NASA's Kepler mission.
 
-I am currently seeking graduate and junior opportunities in:
+Through this project, I am developing my understanding of statistical analysis, data preprocessing, machine learning algorithms and model evaluation.
 
-- Software engineering
-- Android and mobile development
-- Graduate AI and machine-learning engineering
-- Python and data-focused software development
-- QA automation and software tooling
+## Previous Experience
+
+**Dyson — Software Engineering Intern**
+
+Worked within the Android development team, developing reusable components, implementing custom lint rules and developing an internal application for managing shared Android test devices.
+
+## Technical Skills
+
+- **Languages:** Python, Kotlin, Java
+- **Data Science and ML:** Pandas, NumPy, scikit-learn, Matplotlib, Seaborn
+- **Software Development:** Git, Firebase, Jetpack Compose, object-oriented programming and testing
+
+## Other Projects
+
+- [Fight Club](https://github.com/aryanlal03/fight-club-android) — A combat sports matchmaking application developed using Kotlin, Jetpack Compose and Firebase.
+
+## Career Interests
+
+I am currently seeking graduate and junior opportunities in machine learning engineering, artificial intelligence, data science and software engineering.
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/aryan-lal)
-- [Email](mailto:aryanlal10703@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/aryan-lal)
